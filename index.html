@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pemrograman WEB I — 21 Pertemuan</title>
+  <meta name="description" content="Website statis materi Pemrograman WEB I, 21 pertemuan, HTML CSS JavaScript, responsif." />
+  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <img src="assets/img/favicon.png" alt="Logo" />
+      <div>
+        <h1>Pemrograman WEB I</h1>
+        <p>Universitas Pamulang — Materi Perkuliahan (21 Pertemuan)</p>
+      </div>
+    </div>
+    <nav class="top-nav">
+      <button id="toggleTheme" aria-label="Toggle theme">🌙</button>
+      <input id="searchInput" type="search" placeholder="Cari materi..." aria-label="Cari materi" />
+    </nav>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar" id="sidebar">
+      <h2>Pertemuan</h2>
+      <ul id="meetingList" class="meeting-list"></ul>
+    </aside>
+
+    <section class="content">
+      <article id="contentArea" class="content-area">
+        <div class="hero">
+          <img src="assets/img/banner.jpg" alt="Banner" />
+          <div class="hero-text">
+            <h2>Selamat datang di materi Pemrograman WEB I</h2>
+            <p>Website ini menyajikan materi perkuliahan secara terstruktur, responsif, dan mudah dinavigasi. Gunakan panel kiri untuk memilih pertemuan.</p>
+            <ul class="hero-highlights">
+              <li><strong>HTML:</strong> Tag dasar, format teks, tabel, list, hyperlink, multimedia</li>
+              <li><strong>CSS:</strong> Layout, warna, tipografi, responsif</li>
+              <li><strong>JavaScript:</strong> Dialog, event, function, array, DOM</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="quick-actions">
+          <button class="btn" id="showAll">Tampilkan semua ringkasan</button>
+          <button class="btn outline" id="collapseAll">Tutup semua</button>
+        </div>
+
+        <div id="allMeetingsContainer" class="accordion"></div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <p>&copy; 2026 — Materi “Pemrograman WEB I”. Dibuat untuk UAS — Website statis (HTML, CSS, JS) tanpa database.</p>
+      <p>Kontak: prodi TI • Hosting: subdomain/penyedia static hosting</p>
+    </div>
+  </footer>
+
+  <script src="content.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
